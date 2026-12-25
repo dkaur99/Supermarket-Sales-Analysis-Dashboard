@@ -53,8 +53,8 @@ The dashboard includes five interactive slicers:
 These slicers allow management to filter the dashboard and compare sales performance across different business segments.
 
 ## 9. Limitations
--The analysis is based on the dataset provided for the project. 
--The dashboard focuses on sales and outlet performance and does not include additional customer-level information or external market data.
+- The analysis is based on the dataset provided for the project. 
+- The dashboard focuses on sales and outlet performance and does not include additional customer-level information or external market data.
 
 ## 10. Files
 Excel Workbook: [Supermarket Sales Analysis Dashboard(Version2).xlsx](https://github.com/user-attachments/files/36851123/Supermarket.Sales.Analysis.Dashboard.V.2.Recovered.xlsx)
